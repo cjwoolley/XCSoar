@@ -47,8 +47,8 @@ IgcOrIsaPressureAltitudeOrInvalid(const NMEAInfo &basic) noexcept
 {
   if (basic.igc_pressure_altitude_available)
     return basic.igc_pressure_altitude;
-  if (basic.pressure_altitude_available)
-    return basic.pressure_altitude;
+//  if (basic.pressure_altitude_available)
+//    return basic.pressure_altitude;
   return std::nullopt;
 }
 

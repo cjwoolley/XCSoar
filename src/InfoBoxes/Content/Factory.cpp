@@ -423,7 +423,7 @@ static constexpr MetaData meta_data[] = {
   // e_H_Baro
   {
     Group::ALTITUDE,
-    N_("Barometric altitude"),
+    N_("Altitude Barometric"),
     N_("Alt Baro"),
     N_("Barometric altitude obtained from a device equipped with a pressure sensor."),
     UpdateInfoBoxAltitudeBaro,
